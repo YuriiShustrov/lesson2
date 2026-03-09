@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приветствие</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #4169E1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .text {
+            font-size: 48px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="text" id="greeting"></div>
+    <script>
+        const name = prompt('Как вас зовут?');
+        const greetingElement = document.getElementById('greeting');
+        
+        if (name === 'Юра') {
+            greetingElement.textContent = 'Привет, создатель!';
+        } else if (name === 'Катя') {
+            greetingElement.textContent = 'Привет, жена создателя!';
+        } else if (name === 'Тима') {
+            greetingElement.textContent = 'Привет, сын создателя!';
+        } else {
+            greetingElement.textContent = 'Привет, незнакомец!';
+        }
+    </script>
+</body>
+</html>
